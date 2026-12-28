@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.env
+kaggle.json
+
+# Veri seti ve ondan üretilen görseller
+data/
+*.tif
+*.bmp
+*.zip
+sonuclar/**/tahminler/
+sonuclar/yeni_tahminler/
+sonuclar/**/*.jpg
+sonuclar/**/*.png
+
+# Ağırlıklar
+modeller/
+*.pt
+sonuclar/**/weights/

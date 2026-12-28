@@ -1,0 +1,30 @@
+{
+  "model": "yolo11s.pt",
+  "epok": 120,
+  "tamamlanan_epok": 66,
+  "yigin": 16,
+  "sure_sn": 405.8145763874054,
+  "veri": {
+    "train": {
+      "goruntu": 28,
+      "mitoz": 93,
+      "parca": 252,
+      "parcadaki_kutu": 229
+    },
+    "val": {
+      "goruntu": 7,
+      "mitoz": 22,
+      "parca": 63,
+      "parcadaki_kutu": 52
+    }
+  },
+  "guven_esigi": 0.42,
+  "dogrulama": {
+    "TP": 11,
+    "FP": 3,
+    "FN": 11,
+    "precision": 0.7857142857142857,
+    "recall": 0.5,
+    "f1": 0.6111111111111112
+  }
+}

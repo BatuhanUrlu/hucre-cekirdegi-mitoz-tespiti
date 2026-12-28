@@ -1,0 +1,10 @@
+numpy
+opencv-python
+scipy
+scikit-image
+torch
+torchvision
+ultralytics
+# yalnızca Colab defterlerindeki grafikler için
+matplotlib
+pandas
